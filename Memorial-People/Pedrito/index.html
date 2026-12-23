@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memorial People - Pedrito</title>
+  <style>
+    :root {
+      --bg-soft: #fcfaf7;
+      --text-main: #2e2d2b;
+      --text-muted: #6e6a63;
+      --accent: #d4af37;
+      --card-bg: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-soft);
+      color: var(--text-main);
+      font-family: 'Times New Roman', Times, serif;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 460px;
+      background: var(--card-bg);
+      border-radius: 36px 36px 24px 24px;
+      border-top: 4px solid var(--accent);
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.06);
+      padding: 28px 22px 24px;
+      text-align: center;
+    }
+
+    .badge {
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: 30px;
+      font-weight: normal;
+      color: var(--text-main);
+    }
+
+    .video-box {
+      width: 100%;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #141414;
+      margin: 16px 0 20px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    video {
+      width: 100%;
+      max-height: 420px;
+      display: block;
+    }
+
+    .message-box {
+      background: #faf7f0;
+      border-left: 3px solid var(--accent);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: left;
+      line-height: 1.6;
+      font-size: 17px;
+      color: var(--text-main);
+    }
+
+    .message-box p {
+      margin: 0 0 12px;
+    }
+
+    .signature {
+      margin-top: 10px;
+      font-style: italic;
+      color: var(--text-muted);
+      text-align: right;
+      font-size: 16px;
+    }
+
+    .footer-note {
+      margin-top: 18px;
+      font-size: 12px;
+      color: var(--text-muted);
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="badge">En memoria</div>
+    <h1>Pedrito</h1>
+
+    <div class="video-box">
+      <video controls playsinline preload="metadata">
+        <source src="pedrito.mp4" type="video/mp4" />
+        Tu navegador no soporta la reproducción de video.
+      </video>
+    </div>
+
+    <section class="message-box" aria-label="Mensaje de la familia">
+      <p>
+        Siempre te recordaremos por tu alegría, tu espíritu libre y cada momento compartido. Tu huella queda viva en quienes te queremos.
+      </p>
+      <div class="signature">Con todo nuestro cariño, tu familia</div>
+    </section>
+
+    <div class="footer-note">Pet3D · Memorial People</div>
+  </main>
+</body>
+</html>
