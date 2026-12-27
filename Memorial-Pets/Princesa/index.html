@@ -7,7 +7,7 @@
   <style>
     :root {
       --bg-soft: #fcfaf7;
-      --text-main: #2e2d2b;
+      --text-main: #4a4742;
       --text-muted: #6e6a63;
       --accent: #d4af37;
       --card-bg: #ffffff;
@@ -19,7 +19,7 @@
 
     body {
       margin: 0;
-      padding: 24px 16px;
+      padding: 20px 14px;
       min-height: 100vh;
       display: flex;
       align-items: center;
@@ -31,80 +31,107 @@
 
     .card {
       width: 100%;
-      max-width: 440px;
+      max-width: 420px;
       background: var(--card-bg);
-      border-radius: 40px 40px 25px 25px;
+      border-radius: 36px 36px 24px 24px;
       border-top: 4px solid var(--accent);
-      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
-      padding: 28px 22px 24px;
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.06);
+      padding: 22px 20px 24px;
       text-align: center;
     }
 
-    .badge {
-      font-size: 12px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 8px;
-      font-family: Arial, sans-serif;
+    .header-logo {
+      width: 135px;
+      max-width: 65%;
+      height: auto;
+      display: block;
+      margin: 0 auto 14px;
     }
 
-    h1 {
-      margin: 0 0 14px;
-      font-size: 30px;
+    .subtitle {
+      font-style: italic;
+      font-size: 19px;
+      color: var(--text-muted);
+      margin: 0 0 8px;
+    }
+
+    .pet-title {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 0 0 18px;
+    }
+
+    .pet-title h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 2px;
       font-weight: normal;
+      text-transform: uppercase;
       color: var(--text-main);
+    }
+
+    .paws {
+      font-size: 15px;
+      color: #3a7bd5;
+      letter-spacing: 1px;
+      user-select: none;
     }
 
     .video-box {
       width: 100%;
-      border-radius: 20px;
+      border-radius: 14px;
       overflow: hidden;
-      background: #141414;
-      margin: 16px 0 20px;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      background: #000000;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
     }
 
     video {
       width: 100%;
-      max-height: 420px;
+      aspect-ratio: 9 / 16;
+      max-height: 540px;
+      object-fit: cover;
       display: block;
     }
 
     .message-box {
+      margin-top: 18px;
       background: #faf7f0;
       border-left: 3px solid var(--accent);
       border-radius: 12px;
-      padding: 16px;
+      padding: 14px 16px;
       text-align: left;
-      line-height: 1.6;
-      font-size: 17px;
+      line-height: 1.55;
+      font-size: 16px;
       color: var(--text-main);
     }
 
-    .message-box p {
-      margin: 0 0 10px;
-    }
-
     .signature {
+      margin-top: 8px;
       font-style: italic;
       color: var(--text-muted);
       text-align: right;
-      font-size: 16px;
-    }
-
-    .footer-note {
-      margin-top: 18px;
-      font-size: 12px;
-      color: var(--text-muted);
-      font-family: Arial, sans-serif;
+      font-size: 15px;
     }
   </style>
 </head>
 <body>
   <main class="card">
-    <div class="badge">Siempre en nuestro corazón</div>
-    <h1>Princesa</h1>
+    <img
+      class="header-logo"
+      src="../../PET3D-Safe/logo-web.png"
+      alt="PET 3D SAFE"
+      onerror="this.src='../../logo-web.png';"
+    />
+
+    <p class="subtitle">Te amamos mucho</p>
+
+    <div class="pet-title">
+      <span class="paws">🐾🐾</span>
+      <h1>Princesa</h1>
+      <span class="paws">🐾🐾</span>
+    </div>
 
     <div class="video-box">
       <video controls playsinline preload="metadata">
@@ -114,13 +141,9 @@
     </div>
 
     <section class="message-box" aria-label="Mensaje de despedida">
-      <p>
-        Gracias por cada paseo, cada mirada y todo el amor que dejaste en casa. Nunca te vamos a olvidar.
-      </p>
+      Gracias por cada paseo, cada mirada y todo el amor que dejaste en casa. Nunca te vamos a olvidar.
       <div class="signature">Con todo nuestro cariño</div>
     </section>
-
-    <div class="footer-note">Pet3D · Memorial Pets</div>
   </main>
 </body>
 </html>
